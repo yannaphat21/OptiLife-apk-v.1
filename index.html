@@ -1312,10 +1312,9 @@ window.Capacitor.Plugins.App = App;
 window.dispatchEvent(new Event('optilife:capacitor-ready'));
 try {
   if (window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) {
-    await App.addListener('appStateChange', ({ isActive }) => {
-      if (isActive) window.dispatchEvent(new Event('optilife:resume'));
-    });
-  }
+   App.addListener('appStateChange', ({ isActive }) => {
+  if (isActive) window.dispatchEvent(new Event('optilife:resume'));
+}).catch(console.error); 
 } catch (error) {
   console.error('[OptiLife] App lifecycle listener failed', error);
 }
