@@ -1,0 +1,20 @@
+{
+  "name": "optilife",
+  "version": "1.0.1",
+  "private": true,
+  "description": "OptiLife Android app",
+  "scripts": {
+    "build": "vite build --outDir dist --emptyOutDir"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.1",
+    "@capacitor/app": "6.0.2",
+    "@capacitor/core": "6.2.1",
+    "@capacitor/local-notifications": "6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "6.2.1",
+    "vite": "5.4.14"
+  }
+}

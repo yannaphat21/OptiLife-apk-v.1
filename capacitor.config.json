@@ -1,0 +1,6 @@
+{
+  "appId": "com.optilife.app",
+  "appName": "OptiLife",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
